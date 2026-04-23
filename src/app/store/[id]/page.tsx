@@ -1,5 +1,7 @@
 "use client";
 
+export const runtime = 'edge';
+
 import { motion } from "framer-motion";
 import { DollarSign, ShoppingBag, Users, Eye, ArrowUpRight, Plus, ExternalLink, ShoppingCart, Package } from "lucide-react";
 import Link from "next/link";

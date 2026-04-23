@@ -1,5 +1,7 @@
 "use client";
 
+export const runtime = 'edge';
+
 import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Package, Trash2, Search, Edit, Image as ImageIcon, Check, X } from "lucide-react";
 import { useParams } from "next/navigation";

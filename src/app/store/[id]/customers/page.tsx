@@ -1,5 +1,7 @@
 "use client";
 
+export const runtime = 'edge';
+
 import { motion } from "framer-motion";
 import { Users, Search, Download, Filter, Mail, Phone, ShoppingBag, Calendar } from "lucide-react";
 import { useState, useEffect } from "react";

@@ -1,5 +1,7 @@
 "use client";
 
+export const runtime = 'edge';
+
 import { motion } from "framer-motion";
 import { Plus, MapPin, Truck, Save, Trash2, Edit, X } from "lucide-react";
 import { useState, useEffect } from "react";

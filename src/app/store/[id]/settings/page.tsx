@@ -1,5 +1,7 @@
 "use client";
 
+export const runtime = 'edge';
+
 import { motion } from "framer-motion";
 import { Store, Globe, MapPin, Phone, Mail, Link as LinkIcon, MessageCircle, Settings as SettingsIcon, Shield, CreditCard, Bell, Database } from "lucide-react";
 import { useState, useEffect } from "react";
